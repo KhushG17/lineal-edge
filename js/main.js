@@ -29,7 +29,7 @@ const headerFallback = `
 				</a>
 				<a data-link="https://linealedge.themfbox.com/" class="portal-link" role="menuitem" target="_blank" rel="noopener noreferrer">
 					<span class="portal-icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><rect x="3" y="5" width="18" height="12" rx="2" stroke="currentColor" stroke-width="1.8"/><path d="M8 21h8M12 17v4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></span>
-					<span class="portal-copy"><span class="portal-title">Advisor Portal</span></span>
+					<span class="portal-copy"><span class="portal-title">Distributor Portal</span></span>
 					<span class="portal-arrow" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M9 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
 				</a>
 			</div>
@@ -46,7 +46,7 @@ const footerFallback = `
 				Lineal Edge
 			</div>
 			<p class="footer-tagline">Legacy Personal Finance Solutions.</p>
-			<p class="footer-arn">AMFI-Registered Mutual Fund Distributor · ARN-342205</p>
+			<p class="footer-arn">AMFI-Registered Mutual Fund Distributor · <span class="footer-nowrap">ARN-342205</span><br>CIN: U74901RJ2025PTC104003</p>
 			<div class="footer-social">
 				<a href="https://www.facebook.com/people/Lineal-Edge/61573251729745/" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M13.5 22v-8h2.7l.4-3h-3.1V9.1c0-.9.3-1.6 1.6-1.6h1.7V4.8c-.3 0-1.3-.1-2.5-.1-2.4 0-4.1 1.5-4.1 4.3V11H8v3h2.7v8h2.8z"/></svg></a>
 				<a href="https://www.linkedin.com/company/lineal-edge/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452z"/></svg></a>
@@ -58,7 +58,7 @@ const footerFallback = `
 		<div class="footer-col"><h4>Policies</h4><div class="footer-col-body"><a data-link="/policies/faq" class="footer-link">FAQs</a><a data-link="/policies/disclosure" class="footer-link">Disclosure</a><a data-link="/policies/privacy-policy" class="footer-link">Privacy Policy</a><a data-link="/policies/terms-of-service" class="footer-link">Terms of Service</a></div></div>
 		<div class="footer-col"><h4>Get in Touch</h4><div class="footer-col-body"><a href="mailto:info@linealedge.com" class="footer-link">info@linealedge.com</a><a href="tel:+919828024449" class="footer-link">+91-9828024449</a><a href="https://maps.app.goo.gl/hKuiCi1wMzkyhKz19" target="_blank" rel="noopener noreferrer" class="footer-link">385 Gurunanak Pura,<br>Adarsh Nagar, Jaipur-302004</a></div></div>
 	</div>
-	<div class="footer-bottom"><span>© 2026 Lineal Edge. All rights reserved.</span><div class="footer-bottom-links"><a data-link="/policies/disclosure">Disclosure</a><a data-link="/policies/faq">FAQs</a></div></div>
+	<div class="footer-bottom"><span>© 2026 Lineal Edge Private Limited. All rights reserved.</span><div class="footer-bottom-links"><a data-link="/policies/disclosure">Disclosure</a><a data-link="/policies/faq">FAQs</a></div></div>
 </footer>`;
 
 const routeLoaderLogoMarkup = `

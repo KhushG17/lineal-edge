@@ -8710,3 +8710,71 @@ body.page-home .values-inner{
 		gap: 12px !important;
 	}
 }
+
+/* Policy pages: last-updated line, company/contact detail lists, links and list spacing */
+body.page-policy .policy-updated{
+	color: rgba(255,255,255,0.6);
+	font-size: 0.875rem;
+	font-weight: 500;
+	letter-spacing: 0.01em;
+}
+body.page-policy .policy-details{
+	display: grid;
+	grid-template-columns: minmax(140px, max-content) 1fr;
+	gap: 10px 24px;
+	margin: 16px 0 0;
+	padding: 20px 22px;
+	border-radius: 22px;
+	background: rgba(7,31,69,0.03);
+	border: 1px solid rgba(7,31,69,0.08);
+}
+body.page-policy .policy-details + p{
+	margin-top: 16px;
+}
+body.page-policy .policy-details dt{
+	color: var(--navy);
+	font-weight: 600;
+}
+body.page-policy .policy-details dd{
+	margin: 0;
+	color: var(--gray-dark);
+	overflow-wrap: anywhere;
+}
+body.page-policy.page-terms .policy-section a,
+body.page-policy.page-terms .policy-note a,
+body.page-policy.page-privacy .policy-section a,
+body.page-policy.page-privacy .policy-note a,
+body.page-policy .policy-details a{
+	color: var(--navy-light);
+	text-decoration: underline;
+	text-underline-offset: 2px;
+	overflow-wrap: anywhere;
+}
+body.page-policy.page-terms .policy-section ul,
+body.page-policy.page-privacy .policy-section ul{
+	color: var(--gray-dark);
+}
+body.page-policy.page-terms .policy-section li + li,
+body.page-policy.page-privacy .policy-section li + li{
+	margin-top: 8px;
+}
+body.page-policy.page-terms .policy-section ul + .policy-note,
+body.page-policy.page-privacy .policy-section ul + .policy-note,
+body.page-policy.page-disclosure .policy-section p + .policy-note{
+	margin-top: 16px;
+}
+body.page-policy .policy-section{
+	scroll-margin-top: 110px;
+}
+@media (max-width: 760px){
+	body.page-policy .policy-details{
+		grid-template-columns: 1fr;
+		gap: 2px;
+		padding: 16px 18px;
+	}
+	body.page-policy .policy-details dd + dt{
+		margin-top: 10px;
+	}
+}
+
+.footer-arn .footer-nowrap{ white-space: nowrap; }
